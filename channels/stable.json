@@ -2,9 +2,87 @@
   "schema": 1,
   "product": "commgate",
   "channel": "stable",
-  "generated_at": "2026-12-06T16:33:32Z",
-  "latest": "0.5.0-alpha.15",
+  "generated_at": "2026-12-06T19:09:16Z",
+  "latest": "0.5.0-alpha.16",
   "releases": [
+    {
+      "version": "0.5.0-alpha.16",
+      "released_at": "2026-12-06T19:09:13Z",
+      "yanked": false,
+      "notes_url": "https://github.com/kandusm/commgate-releases/releases/tag/v0.5.0-alpha.16",
+      "sha256sums_url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/SHA256SUMS",
+      "notices_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/0.5.0-alpha.16/legal/THIRD_PARTY_NOTICES.txt",
+      "source_offer_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/0.5.0-alpha.16/legal/SOURCE_OFFER.txt",
+      "artifacts": [
+        {
+          "id": "pi-image",
+          "kind": "os-image",
+          "os": "raspberrypi-os",
+          "arch": "arm64",
+          "filename": "commgate-0.5.0-alpha.16-rpi-arm64.img.xz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/commgate-0.5.0-alpha.16-rpi-arm64.img.xz",
+          "size": 639417780,
+          "sha256": "59f94cd2de57bb9acb5a8dfdb7ea4491aa615c1be33ac12c61f1481005252063",
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": "engine-linux-arm64",
+          "kind": "engine",
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "commgate-engine-0.5.0-alpha.16-linux-arm64.tar.gz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/commgate-engine-0.5.0-alpha.16-linux-arm64.tar.gz",
+          "size": 48187322,
+          "sha256": "f48ba1537c752d4baa35f6a815e36ca028b82426e59a8eef5992b13e1c004d46",
+          "content_type": "application/gzip"
+        },
+        {
+          "id": "engine-linux-x64",
+          "kind": "engine",
+          "os": "linux",
+          "arch": "x64",
+          "filename": "commgate-engine-0.5.0-alpha.16-linux-x64.tar.gz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/commgate-engine-0.5.0-alpha.16-linux-x64.tar.gz",
+          "size": 48506510,
+          "sha256": "0de6b391d1514da0c7016a8072fc7d315126c5f2ad9cc07459c4fb272f0264db",
+          "content_type": "application/gzip"
+        },
+        {
+          "id": "drivers",
+          "kind": "drivers",
+          "os": null,
+          "arch": null,
+          "filename": "commgate-drivers-0.5.0-alpha.16.zip",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/commgate-drivers-0.5.0-alpha.16.zip",
+          "size": 974302,
+          "sha256": "162b782fc748d00f0cfa6faa9092ce1e0bd604d4a55e80218f6a5c0c1c1926f1",
+          "content_type": "application/zip",
+          "note": "Control4 driver suite — requires a per-project license from DriverCentral (free 7-day trial included). The gateway engine and image are free to use under the CommGate Engine License (EULA)."
+        },
+        {
+          "id": "install-guide",
+          "kind": "docs",
+          "os": null,
+          "arch": null,
+          "filename": "INSTALL.md",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/INSTALL.md",
+          "size": 43649,
+          "sha256": "849f2401d34b7fc96f1781b738b5ccd28a8fbd701952ea391a95c910838129f9",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "pi-image-sources",
+          "kind": "source",
+          "os": "raspberrypi-os",
+          "arch": "arm64",
+          "filename": "commgate-0.5.0-alpha.16-rpi-arm64-sources-1of1.tar",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/v0.5.0-alpha.16/commgate-0.5.0-alpha.16-rpi-arm64-sources-1of1.tar",
+          "size": 1287301120,
+          "sha256": "29728732b348b39e607d81305568fa28c9af0483c8a7ed35885d6cb8189112db",
+          "content_type": "application/octet-stream"
+        }
+      ]
+    },
     {
       "version": "0.5.0-alpha.15",
       "released_at": "2026-12-06T16:33:30Z",
