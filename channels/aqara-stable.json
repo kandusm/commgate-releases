@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "product": "commgate",
+  "channel": "aqara-stable",
+  "generated_at": "2026-12-20T01:15:24Z",
+  "latest": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "released_at": "2026-12-20T01:15:23Z",
+      "yanked": false,
+      "notes_url": "https://github.com/kandusm/commgate-releases/releases/tag/aqara-v1.0.0",
+      "sha256sums_url": "https://github.com/kandusm/commgate-releases/releases/download/aqara-v1.0.0/SHA256SUMS",
+      "notices_url": null,
+      "license_statement_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/aqara/1.0.0/legal/DRIVERS_LICENSES.txt",
+      "source_offer_url": null,
+      "requires_engine": "0.5.0-alpha.15",
+      "artifacts": [
+        {
+          "id": "drivers",
+          "kind": "drivers",
+          "os": null,
+          "arch": null,
+          "filename": "commgate-drivers-1.0.0.zip",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/aqara-v1.0.0/commgate-drivers-1.0.0.zip",
+          "size": 1087333,
+          "sha256": "d0a7a52c1ae5686f3e23b557a613ffb5a166b5e198ba43278efffda04a74db32",
+          "content_type": "application/zip",
+          "note": "Control4 driver suite — requires a per-project license from DriverCentral (free 7-day trial included). The gateway engine and image are free to use under the CommGate Engine License (EULA)."
+        },
+        {
+          "id": "install-guide",
+          "kind": "docs",
+          "os": null,
+          "arch": null,
+          "filename": "INSTALL.md",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/aqara-v1.0.0/INSTALL.md",
+          "size": 40221,
+          "sha256": "2b0cf77a75afec1eb2c2e480a5ca84120f076e658282bede199bb15dfceb42ee",
+          "content_type": "text/markdown"
+        }
+      ]
+    }
+  ],
+  "component": "aqara"
+}

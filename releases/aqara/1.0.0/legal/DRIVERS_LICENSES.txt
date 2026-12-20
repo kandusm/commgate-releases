@@ -1,0 +1,19 @@
+CommGate for Control4 (Aqara) 1.0.0: licenses of the drivers
+
+The Control4 drivers distributed in this release (commgate-drivers-1.0.0.zip and the .c4z files
+contained therein) contain no software licensed under the GPL or LGPL. No
+corresponding-source offer is required for this driver suite.
+
+What they contain:
+
+- CommVergent's own code: the drivers. This proprietary software is licensed to
+  customers through DriverCentral, subject to the applicable licensing terms.
+- In the parent driver only: DriverCentral's proprietary licensing client,
+  incorporated and distributed under authorization pursuant to CommVergent's
+  Developer Agreement with DriverCentral LLC. All applicable third-party rights
+  are reserved.
+
+The CommGate gateway engine and gateway image are not part of this release. They
+are released separately, with CommVergent's proprietary gateway software licensed
+under the CommGate Engine License Agreement and third-party components governed by
+their respective licenses.
