@@ -1,0 +1,29 @@
+CommGate engine 0.6.0: licenses of the engine
+
+The engine tarballs (commgate-engine-0.6.0-linux-arm64.tar.gz and
+commgate-engine-0.6.0-linux-x64.tar.gz) and the engine software they install
+under /opt/commgate, including when installed as part of the CommGate gateway
+image, contain no software licensed under the GPL or LGPL. No corresponding-source
+offer is required for these engine distributions.
+
+What they contain:
+
+- CommVergent's own code: the engine, its installer and scripts. This proprietary
+  software is licensed under the CommGate Engine License Agreement (EULA.txt).
+- Open-source dependencies of the engine, distributed under permissive licenses:
+  matter.js (@matter/*, Apache-2.0), @noble/curves and @noble/hashes (MIT), and ws
+  (MIT). These components remain subject to their respective licenses. Their
+  applicable license and NOTICE texts are provided in THIRD_PARTY_NOTICES.txt.
+- The Node.js runtime (node/bin/node), distributed under the MIT license and
+  applicable third-party licenses. The accompanying node/LICENSE file includes
+  license texts and notices for Node.js and its dependencies. References to the
+  GPL in that file relate to build-time components, including ICU's Autoconf
+  macros, which are not included in the distributed runtime.
+
+The CommGate gateway image additionally contains Raspberry Pi OS packages,
+including components licensed under the GPL and LGPL. Those components remain
+subject to their respective licenses. See SOURCE_OFFER.txt for information
+concerning corresponding source code.
+
+The Control4 drivers are not part of this release. Each driver suite is released
+and licensed separately.
