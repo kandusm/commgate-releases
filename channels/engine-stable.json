@@ -2,7 +2,7 @@
   "schema": 1,
   "product": "commgate",
   "channel": "engine-stable",
-  "generated_at": "2026-12-22T14:46:15Z",
+  "generated_at": "2026-12-22T17:10:51Z",
   "latest": "0.6.1",
   "releases": [
     {
@@ -81,6 +81,7 @@
       "notices_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/engine/0.6.0/legal/THIRD_PARTY_NOTICES.txt",
       "license_statement_url": null,
       "source_offer_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/engine/0.6.0/legal/SOURCE_OFFER.txt",
+      "required_for_new_units": true,
       "artifacts": [
         {
           "id": "pi-image",
