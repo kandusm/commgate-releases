@@ -2,9 +2,76 @@
   "schema": 1,
   "product": "commgate",
   "channel": "engine-stable",
-  "generated_at": "2026-12-21T15:53:49Z",
-  "latest": "0.6.0",
+  "generated_at": "2026-12-22T14:46:15Z",
+  "latest": "0.6.1",
   "releases": [
+    {
+      "version": "0.6.1",
+      "released_at": "2026-12-22T14:43:49Z",
+      "yanked": false,
+      "notes_url": "https://github.com/kandusm/commgate-releases/releases/tag/engine-v0.6.1",
+      "sha256sums_url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/SHA256SUMS",
+      "notices_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/engine/0.6.1/legal/THIRD_PARTY_NOTICES.txt",
+      "license_statement_url": null,
+      "source_offer_url": "https://github.com/kandusm/commgate-releases/blob/main/releases/engine/0.6.1/legal/SOURCE_OFFER.txt",
+      "artifacts": [
+        {
+          "id": "pi-image",
+          "kind": "os-image",
+          "os": "raspberrypi-os",
+          "arch": "arm64",
+          "filename": "commgate-0.6.1-rpi-arm64.img.xz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/commgate-0.6.1-rpi-arm64.img.xz",
+          "size": 640513100,
+          "sha256": "7a05384121f3d6fd7cf188bb49a7dae7f8f48135c56fc18d716edfb1dad96225",
+          "content_type": "application/x-xz"
+        },
+        {
+          "id": "engine-linux-arm64",
+          "kind": "engine",
+          "os": "linux",
+          "arch": "arm64",
+          "filename": "commgate-engine-0.6.1-linux-arm64.tar.gz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/commgate-engine-0.6.1-linux-arm64.tar.gz",
+          "size": 48207557,
+          "sha256": "5e7095c4518500d6e80f7ca3d00a730c8428a916019f6bad92af7d8b4690dc47",
+          "content_type": "application/gzip"
+        },
+        {
+          "id": "engine-linux-x64",
+          "kind": "engine",
+          "os": "linux",
+          "arch": "x64",
+          "filename": "commgate-engine-0.6.1-linux-x64.tar.gz",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/commgate-engine-0.6.1-linux-x64.tar.gz",
+          "size": 48520849,
+          "sha256": "0438e743a5182ffe6d629f812870b0f5af1c33094d99ea74b5e9877de0d601f0",
+          "content_type": "application/gzip"
+        },
+        {
+          "id": "gateway-guide",
+          "kind": "docs",
+          "os": null,
+          "arch": null,
+          "filename": "GATEWAY-GUIDE.md",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/GATEWAY-GUIDE.md",
+          "size": 11415,
+          "sha256": "c777d60969d14fd71eac1290c76dc219c62aab5866674d90a2918e9b6bdb5e65",
+          "content_type": "text/markdown"
+        },
+        {
+          "id": "pi-image-sources",
+          "kind": "source",
+          "os": "raspberrypi-os",
+          "arch": "arm64",
+          "filename": "commgate-0.6.1-rpi-arm64-sources-1of1.tar",
+          "url": "https://github.com/kandusm/commgate-releases/releases/download/engine-v0.6.1/commgate-0.6.1-rpi-arm64-sources-1of1.tar",
+          "size": 1432616960,
+          "sha256": "cb9cf41807fb966a5d747624518c69622a319891614a3b5b0811687d8a227d77",
+          "content_type": "application/octet-stream"
+        }
+      ]
+    },
     {
       "version": "0.6.0",
       "released_at": "2026-12-21T15:53:47Z",
